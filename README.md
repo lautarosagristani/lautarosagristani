@@ -2,7 +2,7 @@
   Hi, I'm Lautaro Sagristani 
 </h1>
 <p>
-I'm 2nd-year Information Systems Engineering student at UTN Facultad Regional Rosario. I have been developing my programming skills in OOP and Python and C, as well as my skills in systems analysis, including requirements gathering and domain modeling. 
+I'm a 2nd-year Information Systems Engineering student at UTN Facultad Regional Rosario. I have been developing my programming skills in OOP and Python and C, as well as my skills in systems analysis, including requirements gathering and domain modeling. 
 </p>
 
 -  I'm currently working on backend development in Python and Java.
